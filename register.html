@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login</title>
+  <title>Register</title>
   <style>
     * {
     margin: 0;
@@ -13,7 +13,7 @@
 }
 body {
     display: flex;
-    justify-self: center;
+    justify-content: center;
     align-items:center;
     min-height: 100vh;
     background-image: url(cetring.jpg);
@@ -24,9 +24,8 @@ body {
     max-width: 850px;
     background: #fff;
     border-radius: 15px;
-    box-shadow: 0 10px 15px rgba (0,0,0,0);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
     margin: 15px auto;
-    background-image: url(red);
 }
 .login {
     width: 400px;
@@ -48,7 +47,7 @@ p{
     text-align: center;
     margin: 10px;
 }
-.reight img{
+.right img{
     width: 450px;
     height: 100px;
     border-top-right-radius: 15px;
@@ -89,27 +88,27 @@ button:hover {
 }
 
   </style>
-  <link rel="shortcut icon" href="img/warung-removebg-preview (1).png" type="image/x-icon">
+  <link rel="shortcut icon" href="cetring.jpg" type="image/jpeg">
 </head>
 <body>
   <div class="container">
     <div class="login">
-      <form action="landing.html">
+      <form action="index.html" onsubmit="event.preventDefault();location.href='index.html';">
         <h1>Register</h1>
         <hr>
         <br>
         <p>cetring mama daffa</p>
-        <label for="">Username</label>
-        <input type="text" placeholder="username" required>
-        <label for="">Password</label>
-        <input type="password" placeholder="password" required>
-        <button>Login</button>
-        <p>Belum punya akun?<a href="register.html">Register</a>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="username" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="password" autocomplete="new-password" required>
+        <button type="submit">Register</button>
+        <p>Sudah punya akun? <a href="index.html">Login</a>
         </p>
       </form>
     </div>
        <div class="right">
-            <img class="gambar" src="img/warung-removebg-preview (1).png" width="300px">
+            <img class="gambar" src="catring.jpg" alt="Catering Mama Daffa" width="300">
        </div>
   </div>
 </body>

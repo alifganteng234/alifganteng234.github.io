@@ -1,0 +1,5 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: rgb(0, 80, 0); }
+.container { background: #fff; border-radius: 15px; padding: 40px 60px; text-align: center; box-shadow: 0 10px 15px rgba(0,0,0,0.2); }
+.container h1 { margin-bottom: 20px; color: rgb(0, 80, 0); }
+.container h2 { margin: 10px 0; font-size: 1.2em; font-weight: 500; }

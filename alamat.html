@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Contact - Catering Mama Daffa</title>
     <link rel="stylesheet" href="alamat.css" />
     <link rel="stylesheet" href="fakeLoader.css">
   </head>
@@ -12,14 +12,14 @@
       <h2 class="logo">Catering Mama Daffa</h2>
       <nav class="navigation">
         <a href="index.html">Home</a>
-        <a href="Menu.html">Menu</a>
+        <a href="menu.html">Menu</a>
         <a href="alamat.html">Contact</a>
         <a href="galeri.html">Gallery</a>
       </nav>
     </header>
     <div class="contact_us_6">
       <div class="responsive-container-block container">
-        <form class="form-box">
+        <form class="form-box" onsubmit="event.preventDefault();alert('PESANAN LAGI DIPROSES TERIMAKASIH');location.href='terimakasih.html';">
           <div class="container-block form-wrapper">
             <div class="mob-text">
               <p class="text-blk contactus-head">Contact</p>
@@ -33,7 +33,6 @@
                 id="i10mt-3"
               >
                 <p class="text-blk input-title">Username</p>
-                <ion-icon name="person"></ion-icon>
                 <input
                   class="input"
                   id="ijowk-3"
@@ -43,10 +42,8 @@
               </div>
               <div
                 class="responsive-cell-block wk-tab-12 wk-mobile-12 wk-desk-12 wk-ipadp-12"
-                id="ip1yp">
-                <ion-icon name="mail"></ion-icon> 
+                id="ip1yp"> 
                 <p class="text-blk input-title">Email</p>
-                <ion-icon name="mail"></ion-icon>
                 <input
                   class="input"
                   id="ipmgh-3"
@@ -59,11 +56,10 @@
                 id="ih9wi"
               >
                 <p class="text-blk input-title">Nomor telepon</p>
-                <ion-icon name="number"></ion-icon>
                 <input
                   class="input"
                   id="imgis-3"
-                  type="text"
+                  type="tel"
                   placeholder="Masukan nomor telepon..." required
                 />
               </div>
@@ -79,18 +75,7 @@
                 ></textarea>
               </div>
             </div>
-            <script>
-              function tampilPesan() {
-                  alert('PESANAN LAGI DIPROSES TERIMAKASIH ');
-              }
-      
-              window.onload = function() {
-                  const button = document.getElementById('myButton');
-                  button.addEventListener('click', tampilPesan);
-              }
-          </script>
-          <button id="myButton">Klik Saya</button>
-            </button>
+          <button type="submit" id="myButton">Kirim Pesan</button>
           </div>
         </form>
         <div
@@ -108,40 +93,31 @@
               <a class="social-icon-link" href="#" id="ix94i-2-2">
                 <img
                   class="link-img image-block"
-                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-twitter.png"
-                />
+                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-twitter.png" alt="Twitter" />
               </a>
-              <a class="social-icon-link" href="" id="itixd">
+              <a class="social-icon-link" href="alamat.html" id="itixd" aria-label="WhatsApp">
                 <img
                   class="link-img image-block"
-                  src="WA..jpg"
-                />
+                  src="WA..jpg" alt="WhatsApp" />
               </a>
-              <a class="social-icon-link" href="https://maps.app.goo.gl/aqcqStpKS3Cz7oWh8" id="izxvt">
+              <a class="social-icon-link" href="https://maps.app.goo.gl/aqcqStpKS3Cz7oWh8" rel="noopener" id="izxvt">
                 <img
                   class="link-img image-block"
-                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-google.png"
-                />
+                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-google.png" alt="Google Maps" />
               </a>
-              <a class="social-icon-link" href="https://www.instagram.com/rinoo081/" id="izldf-2-2">
+              <a class="social-icon-link" href="https://www.instagram.com/rinoo081/" rel="noopener" id="izldf-2-2">
                 <img
                   class="link-img image-block"
-                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-instagram.png"
-                />
+                  src="https://workik-widget-assets.s3.amazonaws.com/Footer1-83/v1/images/Icon-instagram.png" alt="Instagram" />
               </a>
             </div>
             <div class="map-box container-block"></div>
             <div class="fakeLoader"></div>
-            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-                <script src="fakeLoader.js"></script>
-        
-                <script>
-                    $(document).ready(function () {
-                        $.fakeLoader({
-                            bgColor: '#004807',
-                            spinner:"spinner3"
-                        });
-                    });
-                </script>
-        </body>
+    <script src="fakeLoader.js"></script>
+    <script>fakeLoader({bgColor:"#004807",spinner:"spinner3"});</script>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
         </html>
